@@ -8,8 +8,10 @@ jobs:
   smoke-test:
     runs-on: ubuntu-latest
     strategy:
+      # 单个版本环境不可用时不取消其他版本的测试
+      fail-fast: false
       matrix:
-        python-version: ["3.9", "3.11", "3.12"]
+        python-version: ["3.10", "3.11", "3.12"]
     steps:
       - uses: actions/checkout@v4
 
