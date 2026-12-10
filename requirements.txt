@@ -1,0 +1,7 @@
+python-docx>=1.1.0
+
+# 可选：Windows 上 docx → PDF 走 Word/WPS COM 时需要
+# pywin32>=306; sys_platform == "win32"
+
+# 可选：逐页渲染 PDF 做视觉校验时需要
+# pypdfium2>=4.0

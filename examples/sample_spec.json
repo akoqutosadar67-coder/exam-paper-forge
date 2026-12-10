@@ -1,0 +1,101 @@
+{
+  "meta": {
+    "title": "高三数学函数与导数专题模拟卷（示例）",
+    "subject": "数学",
+    "grade": "高三",
+    "total_score": 35,
+    "duration_minutes": 45,
+    "date": "2026-12-10",
+    "show_info_line": true,
+    "notice": "本卷题目均为 AI 原创示例，仅用于演示排版，使用前请人工核对。",
+    "knowledge_scope": ["函数与导数"]
+  },
+  "sections": [
+    {
+      "type": "选择题",
+      "instruction": "一、选择题：本题共 2 小题，每小题 5 分，共 10 分。",
+      "subtotal": 10,
+      "answer_space_lines": 0,
+      "questions": [
+        {
+          "no": 1,
+          "stem": "已知函数 f(x)=x²-2x+3，则 f(x) 的最小值为（　）",
+          "options": ["A. 1", "B. 2", "C. 3", "D. 4"],
+          "answer": "B",
+          "analysis": "f(x)=(x-1)²+2，当 x=1 时取最小值 2，故选 B。",
+          "knowledge_points": ["二次函数最值"],
+          "difficulty": "基础",
+          "score": 5,
+          "source": {"type": "ai_generated"},
+          "review_required": true,
+          "images": []
+        },
+        {
+          "no": 2,
+          "stem": "下列函数中，在区间 (0,+∞) 上单调递增的是（　）",
+          "options": ["A. y=1/x", "B. y=ln x", "C. y=e⁻ˣ", "D. y=-x²"],
+          "answer": "B",
+          "analysis": "y=ln x 的导数 1/x>0 在 (0,+∞) 恒成立，故单调递增；其余选项在此区间递减。选 B。",
+          "knowledge_points": ["函数单调性", "导数应用"],
+          "difficulty": "基础",
+          "score": 5,
+          "source": {"type": "ai_generated"},
+          "review_required": true,
+          "images": []
+        }
+      ]
+    },
+    {
+      "type": "填空题",
+      "instruction": "二、填空题：本题共 1 小题，每小题 5 分，共 5 分。",
+      "subtotal": 5,
+      "answer_space_lines": 0,
+      "questions": [
+        {
+          "no": 3,
+          "stem": "曲线 y=x³-3x 在点 (1,-2) 处的切线斜率为 ______。",
+          "answer": "0",
+          "analysis": "y'=3x²-3，令 x=1 得 y'=0，故切线斜率为 0。",
+          "knowledge_points": ["导数的几何意义"],
+          "difficulty": "中档",
+          "score": 5,
+          "source": {"type": "ai_generated"},
+          "review_required": true,
+          "images": []
+        }
+      ]
+    },
+    {
+      "type": "解答题",
+      "instruction": "三、解答题：本题共 2 小题，共 20 分。解答应写出文字说明、证明过程或演算步骤。",
+      "subtotal": 20,
+      "answer_space_lines": 6,
+      "questions": [
+        {
+          "no": 4,
+          "stem": "已知函数 f(x)=x³-3x²+2。(1) 求 f(x) 的单调区间；(2) 求 f(x) 在区间 [0,3] 上的最值。",
+          "answer": "(1) 增区间 (-∞,0)、(2,+∞)，减区间 (0,2)；(2) 最大值 2，最小值 -2。",
+          "analysis": "f'(x)=3x²-6x=3x(x-2)。令 f'(x)>0 得 x<0 或 x>2，为增区间；0<x<2 为减区间。比较 f(0)=2、f(2)=-2、f(3)=2，故最大值 2，最小值 -2。",
+          "knowledge_points": ["导数与单调性", "闭区间最值"],
+          "difficulty": "中档",
+          "score": 10,
+          "source": {"type": "ai_generated"},
+          "review_required": true,
+          "images": []
+        },
+        {
+          "no": 5,
+          "stem": "设函数 g(x)=eˣ-ax-1（a∈R）。讨论 g(x) 的单调性。",
+          "answer": "a≤0 时在 R 上单调递增；a>0 时在 (-∞,ln a) 递减，在 (ln a,+∞) 递增。",
+          "analysis": "g'(x)=eˣ-a。当 a≤0 时 eˣ-a>0 恒成立，g 单调递增；当 a>0 时令 g'(x)=0 得 x=ln a，左侧导数为负、右侧为正，故先减后增。",
+          "knowledge_points": ["含参导数", "分类讨论"],
+          "difficulty": "较难",
+          "score": 10,
+          "source": {"type": "ai_generated"},
+          "review_required": true,
+          "images": []
+        }
+      ]
+    }
+  ]
+}

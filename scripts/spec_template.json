@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "title": "XXXX 届高三数学模拟卷",
+    "subject": "数学",
+    "grade": "高三",
+    "total_score": 150,
+    "duration_minutes": 120,
+    "date": "2026-XX-XX",
+    "show_info_line": true,
+    "notice": "",
+    "knowledge_scope": ["函数与导数", "立体几何"]
+  },
+  "sections": [
+    {
+      "type": "选择题",
+      "instruction": "一、选择题：本题共 8 小题，每小题 5 分，共 40 分。在每小题给出的四个选项中，只有一项是符合题目要求的。",
+      "subtotal": 40,
+      "answer_space_lines": 0,
+      "questions": [
+        {
+          "no": 1,
+          "stem": "（示例题干）已知集合 A={1,2,3}，B={2,3,4}，则 A∩B=？",
+          "options": ["A. {1}", "B. {2,3}", "C. {1,2,3,4}", "D. ∅"],
+          "answer": "B",
+          "analysis": "交集取两集合公共元素，A∩B={2,3}，故选 B。",
+          "knowledge_points": ["集合的运算"],
+          "difficulty": "基础",
+          "score": 5,
+          "source": {"type": "ai_generated"},
+          "review_required": true,
+          "images": []
+        }
+      ]
+    },
+    {
+      "type": "填空题",
+      "instruction": "二、填空题：本题共 4 小题，每小题 5 分，共 20 分。",
+      "subtotal": 20,
+      "answer_space_lines": 0,
+      "questions": []
+    },
+    {
+      "type": "解答题",
+      "instruction": "三、解答题：本题共 4 小题，共 70 分。解答应写出文字说明、证明过程或演算步骤。",
+      "subtotal": 70,
+      "answer_space_lines": 6,
+      "questions": []
+    }
+  ]
+}

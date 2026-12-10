@@ -1,0 +1,3 @@
+﻿id,subject,grade,stem,options,answer,analysis,knowledge_points,difficulty,score,source_type,source_url,images
+Q001,数学,高三,"已知集合 A={1,2,3}，B={2,3,4}，则 A∩B=?","A.{1}|B.{2,3}|C.{1,2,3,4}|D.空集",B,交集取公共元素,集合的运算|交集,基础,5,ai_generated,,
+Q002,数学,高三,函数 f(x)=x²-2x+3 的最小值为?,"A.1|B.2|C.3|D.4",B,配方得 (x-1)²+2,二次函数|最值,基础,5,ai_generated,,

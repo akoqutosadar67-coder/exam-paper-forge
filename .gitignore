@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 生成的试卷产物
+out/
+output/
+*.docx
+*.pdf
+
+# 编辑器/系统
+.DS_Store
+Thumbs.db
+*.swp
+
+# 本地题库（含用户自有数据，不入库）
+my_bank.csv
+my_bank.json
